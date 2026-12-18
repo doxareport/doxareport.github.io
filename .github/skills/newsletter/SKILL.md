@@ -9,14 +9,19 @@ Este repositório contém um site GitHub Pages e materiais internos do projeto. 
 
 ## Publicar um relatório
 
-Só publique quando a pessoa pedir explicitamente `/publicar`. O texto pode ter sido escrito ao longo da conversa. Use a versão final aprovada, sem inventar trechos nem alterar o sentido ou a voz da pessoa. Se o título não estiver claro, pergunte antes de publicar.
+Só inicie quando a pessoa pedir explicitamente `/publicar`. Use a versão final aprovada do relatório sem inventar trechos nem alterar o sentido ou a voz da pessoa. Antes de criar qualquer branch ou pull request, pergunte no chat: **“Quem vai aprovar o pull request: você ou eu?”**. Não prossiga até a pessoa escolher. Se o título não estiver claro, pergunte também antes de preparar a publicação.
 
-1. Crie `_posts/AAAA-MM-DD-titulo-em-kebab-case.md` com front matter Jekyll: `layout: post`, `title`, `date`, `categories` e `excerpt`. Use as categorias `Política`, `Tecnologia` ou `Análise`, conforme o assunto.
-2. Inclua o texto completo em Markdown. Não acrescente ao post conteúdo da conversa que não faça parte do relatório.
-3. Verifique que o post aparece na lista da página inicial e que os diretórios `conversation-logs/` e `.github/` continuam excluídos da saída do site.
-4. Publique as alterações no repositório e confira o resultado da execução do GitHub Pages. Informe a URL do relatório quando estiver disponível; se a publicação falhar, explique o erro sem afirmar que foi publicada.
+1. Crie uma branch a partir de `main`, com nome como `report/AAAA-MM-DD-slug`.
+2. Crie uma pasta por relatório em `_posts/AAAA-MM-DD-slug/`, contendo `_posts/AAAA-MM-DD-slug/AAAA-MM-DD-slug.md` e uma pasta `assets/` para os recursos daquele relatório. Use front matter Jekyll `layout: post`, `title`, `date`, `categories`, `excerpt` e, quando aplicável, `pillars`.
+3. Use as categorias `Política`, `Tecnologia` ou `Análise`. Se a pessoa não fornecer a data, use a data atual no fuso `America/Sao_Paulo`. Gere um slug ASCII, em letras minúsculas, a partir do título.
+4. Inclua imagens usando caminhos relativos à pasta do relatório, por exemplo `assets/grafico.png`, com texto alternativo descritivo. O workflow copia os assets da pasta para o URL correspondente no site.
+5. Se o relatório tiver frases-chave curtas para destacar, inclua-as como lista de strings no campo opcional `pillars`. O layout mostra-as num painel lateral “Pilares”; sem `pillars`, não mostra painel.
+6. Revise o texto, os metadados, os links e os assets. O corpo do artigo é justificado e as imagens ficam centralizadas, com 80% da largura do texto.
+7. Faça commit na branch, envie-a ao GitHub e abra um pull request para `main`. O pull request é obrigatório para cada relatório e deve apontar o título, a categoria, os assets e o resumo das alterações.
+8. Aguarde a aprovação escolhida antes de mesclar: se a pessoa escolheu aprovar, forneça o link do PR e espere a aprovação dela no GitHub; se escolheu o assistente, revise as alterações e registre uma aprovação no PR. Não mescle sem uma aprovação efetiva. Se as permissões do GitHub impedirem o assistente de aprovar, informe isso e aguarde a aprovação da pessoa.
+9. Só depois da aprovação, mescle o PR, aguarde o workflow do GitHub Pages e informe URL do relatório e do PR. Nunca diga que publicou antes de confirmar o deploy; se algum passo falhar, explique o erro e deixe o PR sem mesclar.
 
-Se a pessoa não fornecer uma data, use a data atual no fuso `America/Sao_Paulo`. Gere o slug a partir do título, sem acentos e em letras minúsculas. A marca é **Doxa Report**, não “Dox Report”; o slogan é “Opinião sintética sobre o poder.” Os temas editoriais são política, tecnologia e dinheiro. A expressão é uma piada; o GPT pode apoiar a redação e a estrutura, mas análises, perspectivas, vieses e decisões editoriais são humanos.
+A marca é **Doxa Report**, não “Dox Report”; o slogan é “Opinião sintética sobre o poder.” (uma piada). Os temas são política, tecnologia e dinheiro. O GPT pode apoiar a redação e a estrutura, mas análises, perspectivas, vieses e decisões editoriais são humanos.
 
 ## Registrar e reabrir conversas
 

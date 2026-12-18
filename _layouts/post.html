@@ -9,8 +9,20 @@ layout: default
     {% if page.excerpt %}<p class="article-deck">{{ page.excerpt | strip_html | strip }}</p>{% endif %}
     <div class="article-byline"><span class="byline-avatar">δ</span><span>Por Doxa Report</span></div>
   </header>
-  <div class="article-body">
-    {{ content }}
+  <div class="article-layout{% if page.pillars.size > 0 %} has-pillars{% endif %}">
+    <div class="article-body">
+      {{ content }}
+    </div>
+    {% if page.pillars.size > 0 %}
+      <aside class="pillars-panel" aria-label="Pilares deste relatório">
+        <p class="eyebrow">PILARES</p>
+        <ul>
+          {% for pillar in page.pillars %}
+            <li>{{ pillar | escape }}</li>
+          {% endfor %}
+        </ul>
+      </aside>
+    {% endif %}
   </div>
   <a class="back-link article-back" href="{{ '/' | relative_url }}#ultimas">← Voltar aos relatórios</a>
 </article>
