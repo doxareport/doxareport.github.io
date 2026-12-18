@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Caso Deltan Dallagnol: quando o jogo processual prevalece sobre a decisão definitiva"
-date: 2026-12-18 09:00:00 -0300
+date: 2026-12-17 12:00:00 -0300
 categories: Política
 excerpt: "Dallagnol disputou as eleições e chegou à diplomação em meio a uma sequência de liminares, adiamentos e pedidos de vista, apesar das sucessivas restrições impostas pelos tribunais superiores."
 ---
@@ -76,11 +76,7 @@ Na noite de 17 de dezembro, Luiz Fux voltou a intervir, suspendendo a decisão d
 
 ## O padrão das decisões
 
-![Cronologia das decisões e dos atos processuais envolvendo Deltan Dallagnol, com os placares e a proporção de atos favoráveis por tribunal](/assets/deltan_dallagnol_decisoes_2026.svg)
-
-*Figura 1 — Recorte original de 8 de setembro a 17 de dezembro de 2026, até os atos noticiados no início da noite. A imagem foi preservada e não inclui a nova decisão de Fux divulgada posteriormente. Fontes: ⁷, ⁹–¹², ¹⁴, ¹⁶–²².*
-
-Considerando os atos selecionados na figura pelo efeito processual imediato, inclusive os pedidos de vista e os adiamentos que preservaram temporariamente a situação do candidato, observa-se a seguinte distribuição:
+Considerando os atos selecionados pelo efeito processual imediato no recorte analisado, inclusive os pedidos de vista e os adiamentos que preservaram temporariamente a situação do candidato, observa-se a seguinte distribuição:
 
 - **TRE-PR:** 100% de atos favoráveis (3 de 3).
 - **TSE:** 37,5% de atos favoráveis (3 de 8).
