@@ -7,7 +7,7 @@
     <title>{% if page.title %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
     <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | relative_url }}">
   </head>
@@ -15,14 +15,15 @@
     <header class="site-header">
       <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Doxa Report — página inicial">
         <span class="wordmark-mark">D</span>
-        <span class="wordmark-name">doxa<span>report</span></span>
+        <span class="wordmark-name">Doxa<span>Report</span></span>
       </a>
       <nav class="site-nav" aria-label="Navegação principal">
         <a href="{{ '/' | relative_url }}">Início</a>
-        <a href="{{ '/#cronicas' | relative_url }}">Crônicas</a>
+        <a href="{{ '/#politica' | relative_url }}">Política</a>
+        <a href="{{ '/#tecnologia' | relative_url }}">Tecnologia</a>
         <a href="{{ '/#sobre' | relative_url }}">Sobre</a>
       </nav>
-      <a class="header-note" href="{{ '/#cronicas' | relative_url }}">Uma pausa no ruído <span aria-hidden="true">↗</span></a>
+      <a class="header-note" href="{{ '/#ultimas' | relative_url }}">Opinião sintética <span aria-hidden="true">↗</span></a>
     </header>
 
     <main>
