@@ -6,7 +6,7 @@ Newsletter de crônicas e histórias para ler sem pressa. O site é gerado com G
 
 Adicione um arquivo Markdown em `_posts/` com o formato `AAAA-MM-DD-titulo-em-kebab-case.md`. Use o layout `post`, o título, a data, a categoria `Crônica` e um resumo no front matter. A lista da página inicial e o feed Atom são atualizados automaticamente.
 
-No fluxo de trabalho com o Copilot, use `/publicar` quando o texto estiver pronto para publicar. Consulte `.github/skills/newsletter/SKILL.md` para as regras editoriais.
+No Copilot Chat com este repositório aberto, use `/publicar` quando o texto estiver pronto para publicar. O prompt fica em `.github/prompts/publicar.prompt.md`; consulte `.github/skills/newsletter/SKILL.md` para as regras editoriais e de registro de conversas.
 
 ## Arquivos internos
 

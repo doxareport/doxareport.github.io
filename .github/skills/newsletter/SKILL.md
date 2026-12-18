@@ -20,9 +20,9 @@ Se a pessoa não fornecer uma data, use a data atual no fuso `America/Sao_Paulo`
 
 ## Registrar e reabrir conversas
 
-Não salve conversas automaticamente. Só crie ou atualize um registro quando a pessoa disser que a conversa terminou e pedir para salvar o log. Salve em `conversation-logs/` com um ID curto e estável; inclua o ID e a data no nome do arquivo e anote o ID na resposta para que a pessoa possa retomá-lo depois.
+Não salve conversas automaticamente. Só crie ou atualize um registro quando a pessoa disser que a conversa terminou e pedir para salvar o log. Salve a conversa em `conversation-logs/` com um ID curto e estável; inclua o ID e a data no nome do arquivo e anote o ID na resposta para que a pessoa possa retomá-lo depois.
 
-Registre apenas o conteúdo que a pessoa pediu para preservar, com um breve resumo e decisões ou pendências relevantes. Trate esses registros como públicos: não inclua credenciais, segredos ou dados pessoais desnecessários.
+Quando a pessoa pedir o log da conversa, preserve o diálogo disponível e acrescente um resumo breve, decisões e pendências. Trate esses registros como públicos: não inclua credenciais, segredos ou dados pessoais desnecessários.
 
 Quando a pessoa citar um ID de conversa, procure o registro correspondente em `conversation-logs/` e use-o como contexto para retomar o trabalho. Não copie o registro para o site nem para um post.
 
