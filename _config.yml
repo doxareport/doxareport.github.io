@@ -1,9 +1,9 @@
 title: Doxa Report
-description: Opinião sintética sobre o poder. Política, tecnologia e suas zonas de contato.
+description: Notícias sobre como política, tecnologia e dinheiro disputam o poder — e atravessam quase tudo.
 url: https://doxareport.github.io
 lang: pt-BR
 timezone: America/Sao_Paulo
-permalink: /cronicas/:title/
+permalink: /relatorios/:title/
 
 markdown: kramdown
 kramdown:
@@ -12,6 +12,7 @@ kramdown:
 exclude:
   - conversation-logs
   - README.md
+  - INSTRUCOES.md
   - .github
   - Gemfile
   - Gemfile.lock

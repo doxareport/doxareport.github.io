@@ -4,7 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ page.description | default: site.description | escape }}">
-    <title>{% if page.title %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}</title>
+    <title>Doxa</title>
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -21,6 +22,7 @@
         <a href="{{ '/' | relative_url }}">Início</a>
         <a href="{{ '/#politica' | relative_url }}">Política</a>
         <a href="{{ '/#tecnologia' | relative_url }}">Tecnologia</a>
+        <a href="{{ '/#dinheiro' | relative_url }}">Dinheiro</a>
         <a href="{{ '/#sobre' | relative_url }}">Sobre</a>
       </nav>
       <a class="header-note" href="{{ '/#ultimas' | relative_url }}">Opinião sintética <span aria-hidden="true">↗</span></a>
@@ -32,7 +34,7 @@
 
     <footer class="site-footer">
       <a class="footer-wordmark" href="{{ '/' | relative_url }}">Doxa Report<span>.</span></a>
-      <p>Ideias e histórias para ler sem pressa.</p>
+      <p>Política, tecnologia, dinheiro e poder.</p>
       <span class="footer-copy">© {{ site.time | date: '%Y' }} Doxa Report</span>
     </footer>
   </body>

@@ -61,7 +61,7 @@ h1, h2, h3, p { margin-top: 0; }
 .section-heading h2 { margin: 8px 0 0; font: 500 35px/1.2 var(--serif); letter-spacing: -.8px; }
 .section-heading h2 em { color: var(--blue); font-weight: 500; }
 .section-count { padding-bottom: 5px; color: #888d92; font: 8px var(--mono); letter-spacing: .8px; }
-.lens-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.lens-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .lens-card { position: relative; min-height: 258px; padding: 25px 27px; overflow: hidden; border: 1px solid var(--line); }
 .politics-card { background: #e7e5dc; }
 .technology-card { background: #e3e7e4; }
