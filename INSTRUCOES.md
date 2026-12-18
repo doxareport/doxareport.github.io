@@ -4,9 +4,17 @@
 
 Use `/publicar` no Copilot Chat com este repositório aberto. Para cada relatório, o fluxo pergunta quem aprovará o PR (você ou o assistente), cria uma branch e abre um pull request. O PR não pode ser mesclado antes da aprovação. Se o assistente não puder registrar a aprovação no GitHub por limitação de permissão, a aprovação fica aguardando você.
 
-Cada relatório fica numa pasta própria em `_posts/AAAA-MM-DD-slug/`, com o arquivo `AAAA-MM-DD-slug.md` e os recursos em `assets/`. O arquivo Markdown usa `layout: post`, título, data, categoria (`Política`, `Tecnologia` ou `Análise`) e resumo no front matter. A página inicial e o feed Atom são atualizados automaticamente.
+Crie uma pasta por relatório em `_posts/<slug>/`, com o arquivo `AAAA-MM-DD-titulo-em-kebab-case.md` e uma subpasta `assets/` para os arquivos da publicação. Use o layout `post`, título, data, categoria (`Política`, `Tecnologia` ou `Análise`) e resumo no front matter. O Jekyll descobre o post na pasta e atualiza automaticamente a lista da página inicial e o feed Atom. Não crie cópias ou links simbólicos do Markdown na raiz de `_posts/`.
 
-O corpo do relatório é justificado. Imagens devem ter texto alternativo, ocupar 80% da largura do texto e ficar centralizadas. Referencie imagens com caminho relativo, como `assets/grafico.png`; o workflow de Pages copia os assets para a página do relatório.
+Para cada mídia referenciada pelo site, crie um link simbólico em `assets/` na raiz apontando para o arquivo guardado na pasta do relatório. Use `<slug>-<nome-do-arquivo>` no link e no caminho público do Markdown, por exemplo `/assets/meu-relatorio-grafico.png`, para evitar colisões. O arquivo original continua junto ao relatório; o link simbólico o disponibiliza pelo caminho que o Jekyll publica.
+
+Exemplo, executado na raiz do repositório:
+
+```sh
+ln -s "../_posts/meu-relatorio/assets/grafico.png" "assets/meu-relatorio-grafico.png"
+```
+
+O corpo do relatório é justificado. Imagens devem ter texto alternativo, ocupar 80% da largura do texto e ficar centralizadas.
 
 Para mostrar um painel lateral “Pilares”, adicione ao front matter uma lista opcional de frases curtas:
 
