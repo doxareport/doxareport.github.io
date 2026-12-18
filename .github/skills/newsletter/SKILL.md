@@ -16,7 +16,7 @@ Só publique quando a pessoa pedir explicitamente `/publicar`. O texto pode ter 
 3. Verifique que o post aparece na lista da página inicial e que os diretórios `conversation-logs/` e `.github/` continuam excluídos da saída do site.
 4. Publique as alterações no repositório e confira o resultado da execução do GitHub Pages. Informe a URL do relatório quando estiver disponível; se a publicação falhar, explique o erro sem afirmar que foi publicada.
 
-Se a pessoa não fornecer uma data, use a data atual no fuso `America/Sao_Paulo`. Gere o slug a partir do título, sem acentos e em letras minúsculas. A marca é **Doxa Report**, não “Dox Report”; o slogan atual é “Opinião humana sobre o poder.” Os temas editoriais são política, tecnologia e dinheiro. O GPT pode apoiar a redação e a estrutura, mas análises, perspectivas, vieses e decisões editoriais são humanos.
+Se a pessoa não fornecer uma data, use a data atual no fuso `America/Sao_Paulo`. Gere o slug a partir do título, sem acentos e em letras minúsculas. A marca é **Doxa Report**, não “Dox Report”; o slogan é “Opinião sintética sobre o poder.” Os temas editoriais são política, tecnologia e dinheiro. A expressão é uma piada; o GPT pode apoiar a redação e a estrutura, mas análises, perspectivas, vieses e decisões editoriais são humanos.
 
 ## Registrar e reabrir conversas
 
