@@ -1,0 +1,17 @@
+title: Doxa Report
+description: Crônicas, ideias e histórias para ler sem pressa.
+url: https://doxareport.github.io
+lang: pt-BR
+timezone: America/Sao_Paulo
+permalink: /cronicas/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - conversation-logs
+  - README.md
+  - .github
+  - Gemfile
+  - Gemfile.lock
