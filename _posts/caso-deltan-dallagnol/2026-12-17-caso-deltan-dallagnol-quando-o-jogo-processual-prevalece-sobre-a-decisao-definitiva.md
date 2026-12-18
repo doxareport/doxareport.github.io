@@ -4,6 +4,10 @@ title: "Caso Deltan Dallagnol: quando o jogo processual prevalece sobre a decis�
 date: 2026-12-17 12:00:00 -0300
 categories: Política
 excerpt: "Dallagnol disputou as eleições e chegou à diplomação em meio a uma sequência de liminares, adiamentos e pedidos de vista, apesar das sucessivas restrições impostas pelos tribunais superiores."
+pillars:
+  - "Escolher não decidir ainda é uma escolha."
+  - "Grupo 1: Dino, plenário TSE."
+  - "Grupo 2: Deltan, Nunes, Mendonça, Fux, plenário TRE-PR."
 ---
 
 **Crítico, quando procurador, da multiplicidade de recursos judiciais disponíveis a pessoas poderosas, Dallagnol disputou as eleições e chegou à diplomação em meio a uma sequência de liminares, adiamentos e pedidos de vista, apesar das sucessivas restrições impostas pelos tribunais superiores.**
@@ -75,6 +79,11 @@ O TRE-PR realizou a diplomação na tarde daquele dia, fundamentando sua atuaç�
 Na noite de 17 de dezembro, Luiz Fux voltou a intervir, suspendendo a decisão de Floriano e restabelecendo os efeitos do diploma. A nova decisão foi noticiada pela Folha de S.Paulo às 20h59. Fux argumentou que o julgamento no TSE ainda não havia sido concluído e que um ministro da corte eleitoral não poderia afastar individualmente sua determinação no STF. A elegibilidade de Dallagnol permaneceu pendente de resolução definitiva. ⁵
 
 ## O padrão das decisões
+
+<figure>
+  <img src="/assets/caso-deltan-dallagnol-polos-antagonicos-2026.png" alt="Mapa antagonista dos dois grupos de atores envolvidos no caso Deltan Dallagnol">
+  <figcaption>Figura — Os dois polos do embate processual e seus efeitos acumulados.</figcaption>
+</figure>
 
 ![Cronologia das decisões e dos atos processuais envolvendo Deltan Dallagnol, com os placares e a proporção de atos favoráveis por tribunal](/assets/deltan_dallagnol_decisoes_2026.png)
 
