@@ -1,1 +1,0 @@
-caso-deltan-dallagnol/2026-12-17-caso-deltan-dallagnol-quando-o-jogo-processual-prevalece-sobre-a-decisao-definitiva.md
