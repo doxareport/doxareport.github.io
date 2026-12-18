@@ -18,8 +18,6 @@ O CSS foi ajustado para justificar os parágrafos e mostrar imagens do artigo co
 - Guardar os assets da publicação junto ao Markdown e expor a imagem no site por link simbólico em `assets/`.
 - Usar o PNG enviado pela pessoa sem recriá-lo ou alterá-lo.
 - Aplicar alinhamento justificado ao texto e largura de 80%, centralizada, às imagens nos artigos.
-- Adicionar ao relatório os pilares “Escolher não decidir ainda é uma escolha”, “Grupo 1: Dino, plenário TSE” e “Grupo 2: Deltan, Nunes, Mendonça, Fux, plenário TRE-PR”.
-- Representar os dois grupos como polos antagônicos em uma nova figura editorial.
 
 ## Histórico breve
 
